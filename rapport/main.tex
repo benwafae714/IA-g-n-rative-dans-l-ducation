@@ -1,0 +1,307 @@
+
+\documentclass[12pt,a4paper]{report}
+
+% Langue et encodage
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% Mise en page
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{setspace}
+\onehalfspacing
+
+% Images
+\usepackage{graphicx}
+\usepackage{float}
+
+% Tableaux
+\usepackage{array}
+\usepackage{tabularx}
+
+% Couleurs
+\usepackage[table]{xcolor}
+
+\definecolor{gris}{HTML}{3F4143}
+\definecolor{beige}{HTML}{A99472}
+% Liens
+\usepackage{url}
+
+
+% Couleur bleue pour les chapitres et sections
+\renewcommand{\chaptername}{Chapitre}
+
+\begin{document}
+
+	
+	% PAGE DE GARDE
+	
+	\begin{titlepage}
+		\begin{center}
+			
+			\vspace*{1cm}
+			
+			{\Large\textcolor{gris}{
+					ÉCOLE NATIONALE DES TECHNOLOGIES AVANCÉES
+			}}\\[0.3cm]
+			
+			{\large\textcolor{beige}{Dakhla}}
+			
+			\vspace{2cm}
+			
+			{\color{beige}\rule{0.8\textwidth}{1pt}}
+			
+			\vspace{1cm}
+			
+			{\Huge\bfseries\textcolor{gris}{
+					L'intelligence artificielle générative
+			}}
+			
+			\vspace{0.5cm}
+			
+			{\LARGE\textcolor{beige}{
+					Dans l'éducation
+			}}
+			
+			\vspace{1cm}
+			
+			{\color{beige}\rule{0.8\textwidth}{1pt}}
+			
+			\vspace{1.5cm}
+			
+			{\Large\bfseries\textcolor{gris}{Rapport de projet}}
+			
+			\vspace{1.5cm}
+			
+		\end{center}
+		
+		\begin{flushleft}
+			
+			\textbf{\textcolor{gris}{Réalisé par :}}
+			
+			\vspace{0.5cm}
+			
+			1. Sara El Amrani
+			
+			2. Youssef Benali
+			
+			3. Imane Berrada
+			
+			4. Adam El Idrissi
+			
+			\vspace{1cm}
+			
+			\textbf{\textcolor{gris}{Encadré par :}}
+			
+			Professeur : M. Ahmed Alaoui
+			
+		\end{flushleft}
+		
+		\vfill
+		
+		\begin{center}
+			{\large\textcolor{gris}{Année universitaire : 2026--2027}}
+		\end{center}
+		
+	\end{titlepage}
+	
+	\tableofcontents
+	\newpage
+	\setcounter{chapter}{2}
+	\chapter{Les avantages, les limites et les risques}
+	\section{Introduction}
+	
+	
+	L'intelligence artificielle générative occupe une place de plus en plus importante dans le domaine de l'éducation. Elle offre de nouvelles possibilités aux étudiants et aux enseignants, notamment grâce à la création de contenus, à l'explication des concepts et à l'accompagnement pédagogique.
+	
+	Cependant, malgré ses nombreux avantages, son utilisation présente également certaines limites et certains risques qui doivent être pris en considération \cite{unesco2023}.
+	
+	
+	
+	\section{Les avantages de l'intelligence artificielle générative}
+	
+	L'intelligence artificielle générative présente plusieurs avantages dans le domaine éducatif. Elle peut faciliter l'apprentissage, accompagner les étudiants et contribuer à améliorer certaines pratiques pédagogiques \cite{oecd2023}.
+	
+	\subsection{Un apprentissage personnalisé}
+	L'IA peut adapter les explications et les exercices au niveau et aux besoins de chaque étudiant. Elle permet ainsi de faciliter la compréhension des cours et de progresser à son propre rythme.
+	
+	\subsection{Une assistance pédagogique disponible}
+	
+	Les outils d'IA peuvent répondre aux questions des étudiants à tout moment, expliquer des notions difficiles et proposer des exemples pratiques.
+	
+	\subsection{Un gain de temps}
+	
+	L'IA peut aider les étudiants à résumer des documents, organiser leurs idées et préparer leurs travaux. Elle permet également aux enseignants de faciliter certaines tâches pédagogiques.
+	
+	\subsection{Le développement de la créativité}
+	
+	L'IA générative peut proposer des idées, créer des scénarios et aider à réaliser différents projets éducatifs. Elle encourage ainsi l'expérimentation et la créativité.
+	
+	\subsection{L'amélioration de l'accessibilité}
+	
+	Elle peut faciliter l'apprentissage grâce à la traduction, à la reformulation et à la simplification des contenus. Ces fonctionnalités peuvent aider les étudiants ayant des difficultés linguistiques ou de compréhension.
+	
+	
+	% Image 1 : Les avantages
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.75\textwidth]{../Images/avantages.jpeg}
+		\caption{L'intelligence artificielle comme outil d'aide à l'apprentissage.}
+		\label{fig:avantages}
+	\end{figure}
+	
+	
+	\section{Les limites de l'intelligence artificielle générative}
+	
+	Malgré ses avantages, l'intelligence artificielle générative présente plusieurs limites qui peuvent influencer la qualité de l'apprentissage.
+	
+	\subsection{Des informations parfois incorrectes}
+	
+	Les outils d'IA peuvent générer des informations fausses, imprécises ou dépassées. Il est donc nécessaire de vérifier les réponses à l'aide de sources fiables.
+	
+	\subsection{Une compréhension limitée du contexte}
+	
+	L'IA ne comprend pas toujours correctement les questions complexes ou les situations particulières. Ses réponses peuvent parfois manquer de précision.
+	
+	\subsection{Le risque de dépendance}
+	
+	Une utilisation excessive de l'IA peut réduire l'autonomie des étudiants et leur capacité à résoudre des problèmes par eux-mêmes.
+	
+	\subsection{Les inégalités d'accès}
+	
+	Tous les étudiants ne disposent pas des mêmes équipements, d'une connexion Internet stable ou d'un accès aux outils d'IA. Cela peut créer des inégalités dans les possibilités d'apprentissage.
+	
+	\subsection{L'absence d'interaction humaine réelle}
+	
+	L'IA ne peut pas remplacer complètement les échanges humains, l'accompagnement émotionnel et l'expérience pédagogique d'un enseignant.
+	
+	% Image 2 : Les limites
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.75\textwidth]{../Images/limites.jpeg}
+		\caption{La nécessité de vérifier les informations générées par l'IA.}
+		\label{fig:limites}
+	\end{figure}
+	
+	\section{Les risques liés à l'utilisation de l'IA générative}
+	
+	L'utilisation de l'intelligence artificielle générative dans l'éducation peut également entraîner plusieurs risques :
+	
+	\subsection{Le plagiat et la tricherie académique}
+	
+	Certains étudiants peuvent utiliser les réponses générées par l'IA sans les comprendre ou sans mentionner leur utilisation. Cela peut nuire à l'honnêteté académique.
+	
+	\subsection{La protection des données personnelles}
+	
+	Le partage d'informations personnelles ou de documents confidentiels avec certains outils d'IA peut présenter des risques pour la confidentialité des données.
+	
+	\subsection{Les biais et la discrimination}
+	
+	Les systèmes d'IA peuvent reproduire des préjugés présents dans leurs données d'entraînement. Leurs réponses peuvent donc être injustes ou discriminatoires.
+	
+	\subsection{La désinformation}
+	
+	L'IA peut produire des contenus trompeurs, des références inexistantes ou des informations présentées comme vraies alors qu'elles sont incorrectes.
+	
+	\subsection{La diminution de l'esprit critique}
+	
+	Si les étudiants acceptent automatiquement les réponses de l'IA, ils risquent de moins développer leur capacité d'analyse, de réflexion et de vérification.
+	
+	\section{Synthèse des limites et des risques}
+	
+	Le tableau suivant présente une synthèse des principales limites et des risques liés à l'utilisation de l'intelligence artificielle générative dans l'éducation.
+	
+	% Image 3 : Les risques
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.75\textwidth]{../Images/risques.jpeg}
+		\caption{Les enjeux de la protection des données personnelles.}
+		\label{fig:risques}
+	\end{figure}
+	
+	
+	
+	\begin{table}[htbp]
+		\centering
+		\renewcommand{\arraystretch}{1.5}
+		\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{3cm}|X|X|}
+			\hline
+			\rowcolor{beige!15}
+			\textbf{Catégorie} & \textbf{Élément} & \textbf{Conséquence possible} \\
+			\hline
+			Limite & Informations incorrectes & Mauvaise compréhension des cours. \\
+			\hline
+			Limite & Dépendance technologique & Diminution de l'autonomie. \\
+			\hline
+			Limite & Inégalités d'accès & Différences entre les étudiants. \\
+			\hline
+			Risque & Plagiat académique & Atteinte à l'intégrité universitaire. \\
+			\hline
+			Risque & Atteinte à la confidentialité & Exposition des données personnelles. \\
+			\hline
+			Risque & Désinformation & Diffusion de contenus trompeurs. \\
+			\hline
+			Risque & Biais algorithmiques & Réponses injustes ou discriminatoires. \\
+			\hline
+		\end{tabularx}
+		\caption{Synthèse des principales limites et des risques de l'IA générative dans l'éducation.}
+		\label{tab:limites-risques}
+	\end{table}
+	
+	\section{Recommandations pour une utilisation responsable}
+	
+	Afin de profiter des avantages de l'intelligence artificielle générative tout en limitant ses risques, il est important d'adopter certaines bonnes pratiques dans le domaine éducatif.
+	
+	\subsection{Vérifier les informations}
+	
+	Les étudiants doivent vérifier les réponses générées par l'IA en les comparant avec des sources fiables, telles que les livres, les articles scientifiques et les documents officiels.
+	
+	\subsection{La protection des données personnelles}
+	
+	Le partage d'informations personnelles ou de documents confidentiels avec certains outils d'IA peut présenter des risques pour la confidentialité des données. Il est donc important de protéger les informations sensibles et de respecter les règles de sécurité numérique \cite{unesco2023}.
+	
+	
+	\subsection{Utiliser l'IA comme un outil d'assistance}
+	
+	L'IA doit être considérée comme un moyen de faciliter l'apprentissage et non comme un remplacement de l'effort personnel, de la réflexion ou du travail de l'étudiant.
+	
+	\subsection{Respecter l'intégrité académique}
+	
+	Les étudiants doivent éviter le plagiat, mentionner l'utilisation de l'IA lorsque cela est nécessaire et respecter les règles fixées par leur établissement.
+	
+	\subsection{Développer l'esprit critique}
+	
+	Il est essentiel de réfléchir aux réponses proposées par l'IA, de poser des questions et de ne pas accepter automatiquement toutes les informations générées.
+	
+	% Image 4 : Utilisation responsable
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.75\textwidth]{../Images/utilisation_responsable.jpeg}
+		\caption{L'accompagnement des étudiants vers une utilisation responsable de l'IA.}
+		\label{fig:responsable}
+	\end{figure}
+	
+	
+	\begin{thebibliography}{9}
+		
+		\bibitem{unesco2023}
+		UNESCO (2023).
+		\textit{Guidance for Generative AI in Education and Research}.
+		Paris : UNESCO.
+		
+		Disponible sur :
+		\url{https://unesdoc.unesco.org/ark:/48223/pf0000386693}
+		
+		\bibitem{oecd2023}
+		OECD (2023).
+		\textit{OECD Digital Education Outlook 2023:
+			Towards an Effective Digital Education Ecosystem}.
+		Paris : OECD Publishing.
+		
+		Disponible sur :
+		\url{https://doi.org/10.1787/c74f03de-en}
+		
+	\end{thebibliography}
+	
+\end{document}
