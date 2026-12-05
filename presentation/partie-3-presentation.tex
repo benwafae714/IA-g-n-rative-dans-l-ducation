@@ -1,0 +1,248 @@
+
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+
+% Theme
+\usetheme{Madrid}
+\setbeamertemplate{navigation symbols}{}
+
+% Couleurs
+\definecolor{BleuPrincipal}{RGB}{0,65,145}
+\definecolor{BleuClair}{RGB}{220,232,247}
+
+\setbeamercolor{structure}{fg=BleuPrincipal}
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{frametitle}{fg=white,bg=BleuPrincipal}
+\setbeamercolor{block title}{fg=white,bg=BleuPrincipal}
+\setbeamercolor{block body}{fg=black,bg=BleuClair}
+
+% Titres des diapositives
+\setbeamertemplate{frametitle}{
+	\nointerlineskip
+	\begin{beamercolorbox}[
+		wd=\paperwidth,
+		ht=0.65cm,
+		dp=0.2cm,
+		leftskip=0.35cm
+		]{frametitle}
+		\usebeamerfont{frametitle}\insertframetitle
+	\end{beamercolorbox}
+}
+
+% Pied de page
+\setbeamertemplate{footline}{
+	\leavevmode
+	\hbox{
+		\begin{beamercolorbox}[
+			wd=.25\paperwidth,
+			ht=2.7ex,
+			dp=1ex,
+			center
+			]{author in head/foot}
+			\color{white}\scriptsize ENTA -- Dakhla
+		\end{beamercolorbox}
+		\begin{beamercolorbox}[
+			wd=.50\paperwidth,
+			ht=2.7ex,
+			dp=1ex,
+			center
+			]{title in head/foot}
+			\color{white}\scriptsize IA Générative et Éducation
+		\end{beamercolorbox}
+		\begin{beamercolorbox}[
+			wd=.25\paperwidth,
+			ht=2.7ex,
+			dp=1ex,
+			right
+			]{date in head/foot}
+			\color{white}\scriptsize
+			4 décembre 2026 \quad
+			\insertframenumber/6 \hspace{0.2cm}
+		\end{beamercolorbox}
+	}
+}
+
+\setbeamercolor{author in head/foot}{bg=BleuPrincipal}
+\setbeamercolor{title in head/foot}{bg=BleuPrincipal}
+\setbeamercolor{date in head/foot}{bg=BleuPrincipal}
+
+\begin{document}
+	
+	% 1. Introduction
+	\begin{frame}{Contexte et problématique}
+		
+		L'intelligence artificielle générative occupe une place
+		de plus en plus importante dans l'éducation.
+		
+		\medskip
+		
+		Elle offre de nouvelles possibilités :
+		
+		\begin{itemize}
+			\item Création de contenus éducatifs.
+			\item Explication des notions difficiles.
+			\item Accompagnement pédagogique.
+		\end{itemize}
+		
+		\medskip
+		
+		\begin{block}{Problématique}
+			Comment profiter des avantages de l'IA tout en maîtrisant
+			ses limites et ses risques ?
+		\end{block}
+		
+	\end{frame}
+	
+	% 2. Les avantages
+	\begin{frame}{Les avantages de l'IA générative}
+		
+		\begin{itemize}
+			
+			\item \textbf{\color{BleuPrincipal}Apprentissage personnalisé :}
+			adaptation au niveau de chaque étudiant.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Assistance pédagogique :}
+			réponses aux questions et explication des cours.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Gain de temps :}
+			résumé des documents et organisation des idées.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Créativité :}
+			proposition d'idées et aide aux projets.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Accessibilité :}
+			traduction et simplification des contenus.
+			
+		\end{itemize}
+		
+	\end{frame}
+	
+	% 3. Les limites
+	\begin{frame}{Les limites de l'IA générative}
+		
+		\begin{itemize}
+			
+			\item Informations parfois incorrectes ou imprécises.
+			
+			\medskip
+			
+			\item Compréhension limitée du contexte.
+			
+			\medskip
+			
+			\item Risque de dépendance technologique.
+			
+			\medskip
+			
+			\item Inégalités d'accès aux outils numériques.
+			
+			\medskip
+			
+			\item Absence d'interaction humaine réelle.
+			
+		\end{itemize}
+		
+	\end{frame}
+	
+	% 4. Les risques
+	\begin{frame}{Les risques liés à son utilisation}
+		
+		\begin{itemize}
+			
+			\item \textbf{\color{BleuPrincipal}Plagiat :}
+			utilisation des réponses sans compréhension
+			ni mention de l'IA.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Données personnelles :}
+			risques pour la confidentialité.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Biais :}
+			réponses parfois injustes ou discriminatoires.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Désinformation :}
+			contenus trompeurs ou incorrects.
+			
+			\medskip
+			
+			\item \textbf{\color{BleuPrincipal}Esprit critique :}
+			diminution de la réflexion personnelle
+			en cas d'utilisation excessive.
+			
+		\end{itemize}
+		
+	\end{frame}
+	
+	% 5. Utilisation responsable
+	\begin{frame}{Vers une utilisation responsable}
+		
+		\begin{itemize}
+			
+			\item Vérifier les informations et les sources.
+			
+			\medskip
+			
+			\item Protéger les données personnelles.
+			
+			\medskip
+			
+			\item Respecter l'intégrité académique.
+			
+			\medskip
+			
+			\item Utiliser l'IA comme un outil d'aide.
+			
+			\medskip
+			
+			\item Développer son esprit critique.
+			
+		\end{itemize}
+		
+		\medskip
+		
+		\begin{block}{L'objectif}
+			Profiter des possibilités de l'IA sans remplacer
+			la réflexion humaine.
+		\end{block}
+		
+	\end{frame}
+	
+	% 6. Références bibliographiques
+	\begin{frame}{Références bibliographiques}
+		
+		\begin{thebibliography}{9}
+			
+			\bibitem{unesco}
+			UNESCO (2023).
+			\newblock \textit{Guidance for Generative AI in Education and Research}.
+			
+			\medskip
+			
+			\bibitem{oecd}
+			OECD (2023).
+			\newblock \textit{OECD Digital Education Outlook 2023:
+				Towards an Effective Digital Education Ecosystem}.
+			
+		\end{thebibliography}
+		
+	\end{frame}
+	
+\end{document}
